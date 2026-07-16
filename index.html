@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Fit — Доставка правильного питания без глютена и сахара</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#F4FBF7',
+                            green: '#22C55E',
+                            darkGreen: '#15803D',
+                            dark: '#0F172A',
+                            gray: '#64748B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-white text-brand-dark antialiased">
+
+    <header class="fixed top-0 left-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-2">
+                <span class="text-2xl font-extrabold tracking-tight text-brand-dark">SWEET<span class="text-brand-green">FIT</span></span>
+            </a>
+            <nav class="hidden md:flex space-x-8 font-medium text-sm">
+                <a href="#about" class="hover:text-brand-green transition-colors">О нас</a>
+                <a href="#hits" class="hover:text-brand-green transition-colors">Хиты</a>
+                <a href="#menu" class="hover:text-brand-green transition-colors">Меню</a>
+                <a href="#advantages" class="hover:text-brand-green transition-colors">Польза</a>
+                <a href="#reviews" class="hover:text-brand-green transition-colors">Отзывы</a>
+            </nav>
+            <div class="flex items-center space-x-4">
+                <a href="tel:+79991234567" class="hidden lg:block text-sm font-semibold hover:text-brand-green transition-colors">+7 (999) 123-45-67</a>
+                <a href="#order" class="bg-brand-green hover:bg-brand-darkGreen text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all shadow-lg shadow-brand-green/20">Заказать рацион</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-gradient-to-b from-brand-light to-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6 text-center lg:text-left">
+                    <span class="inline-block bg-brand-green/10 text-brand-darkGreen text-xs font-bold tracking-wider uppercase px-4 py-1.5 rounded-full">
+                        0% Сахара • 0% Глютена
+                    </span>
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-none text-brand-dark">
+                        Чистая энергия для <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-green to-emerald-600">спорта и здоровья</span>
+                    </h1>
+                    <p class="text-lg text-brand-gray max-w-xl mx-auto lg:mx-0">
+                        Премиальное меню, разработанное нутрициологами для профессиональных спортсменов и контроля гликемического индекса при диабете. Доставка в день приготовления.
+                    </p>
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
+                        <a href="#menu" class="bg-brand-dark hover:bg-brand-dark/90 text-white px-8 py-4 rounded-full font-bold transition-all text-center">
+                            Перейти к меню
+                        </a>
+                        <a href="#about" class="border border-gray-200 hover:border-brand-green px-8 py-4 rounded-full font-bold transition-all text-center flex items-center justify-center space-x-2">
+                            <span>Узнать больше</span>
+                            <svg class="w-4 h-4 text-brand-green" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="relative flex justify-center">
+                    <div class="absolute w-72 h-72 sm:w-96 sm:h-96 bg-brand-green/10 rounded-full blur-3xl -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
+                    <div class="w-full max-w-md aspect-square bg-gradient-to-br from-emerald-50 to-emerald-100 rounded-[2.5rem] border border-brand-green/20 p-8 flex flex-col justify-between shadow-2xl relative">
+                        <div class="absolute top-6 right-6 bg-white/80 backdrop-blur px-3 py-1.5 rounded-full text-xs font-bold text-brand-green border border-brand-green/10">GI < 50 (Низкий ГИ)</div>
+                        <div class="my-auto text-center space-y-4">
+                            <span class="text-6xl">🥗</span>
+                            <h3 class="font-extrabold text-2xl">Свежесть в каждой калории</h3>
+                            <p class="text-sm text-brand-gray">Используем натуральные сахарозаменители нового поколения (эритрит, стевия) и альтернативную муку.</p>
+                        </div>
+                        <div class="flex justify-around border-t border-brand-green/10 pt-4 text-center">
+                            <div>
+                                <span class="block font-bold text-lg text-brand-dark">0%</span>
+                                <span class="text-[10px] text-brand-gray uppercase tracking-wider">Глютен</span>
+                            </div>
+                            <div class="border-l border-brand-green/10"></div>
+                            <div>
+                                <span class="block font-bold text-lg text-brand-dark">0%</span>
+                                <span class="text-[10px] text-brand-gray uppercase tracking-wider">Сахар</span>
+                            </div>
+                            <div class="border-l border-brand-green/10"></div>
+                            <div>
+                                <span class="block font-bold text-lg text-brand-green">FIT</span>
+                                <span class="text-[10px] text-brand-gray uppercase tracking-wider">Белки</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hits" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-green font-bold text-sm tracking-widest uppercase">Выбор наших клиентов</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 tracking-tight">Бестселлеры Sweet Fit</h2>
+                <p class="text-brand-gray mt-4 text-lg">Эти блюда заказывают чаще всего. Идеальный баланс вкуса и пользы без компромиссов.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-brand-light rounded-3xl p-6 border border-brand-green/10 hover:shadow-xl transition-all group">
+                    <div class="aspect-video w-full bg-emerald-100/50 rounded-2xl mb-6 flex items-center justify-center text-4xl group-hover:scale-105 transition-transform">🥑</div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold text-brand-green bg-white px-2.5 py-1 rounded-full border border-brand-green/10">Низкоуглеводное</span>
+                        <span class="text-xs text-brand-gray font-medium">380 ккал</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Кето-боул с лососем и авокадо</h3>
+                    <p class="text-sm text-brand-gray mb-6">Слабосоленый лосось, спелый авокадо, яйцо пашот, микс зелени под соусом из дижонской горчицы без сахара.</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-brand-green/10">
+                        <span class="text-xl font-extrabold text-brand-dark">650 ₽</span>
+                        <button onclick="alert('Блюдо добавлено в корзину')" class="bg-brand-dark hover:bg-brand-green text-white hover:text-white px-4 py-2 rounded-full text-xs font-bold transition-colors">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="bg-brand-light rounded-3xl p-6 border border-brand-green/10 hover:shadow-xl transition-all group">
+                    <div class="aspect-video w-full bg-emerald-100/50 rounded-2xl mb-6 flex items-center justify-center text-4xl group-hover:scale-105 transition-transform">🥩</div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold text-brand-green bg-white px-2.5 py-1 rounded-full border border-brand-green/10">Высокобелковое</span>
+                        <span class="text-xs text-brand-gray font-medium">520 ккал</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Медальоны из телятины на гриле</h3>
+                    <p class="text-sm text-brand-gray mb-6">Нежнейшая телятина су-вид, гарнир из запеченной спаржи и соус на основе лесных грибов и кокосовых сливок.</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-brand-green/10">
+                        <span class="text-xl font-extrabold text-brand-dark">820 ₽</span>
+                        <button onclick="alert('Блюдо добавлено в корзину')" class="bg-brand-dark hover:bg-brand-green text-white hover:text-white px-4 py-2 rounded-full text-xs font-bold transition-colors">В корзину</button>
+                    </div>
+                </div>
+
+                <div class="bg-brand-light rounded-3xl p-6 border border-brand-green/10 hover:shadow-xl transition-all group">
+                    <div class="aspect-video w-full bg-emerald-100/50 rounded-2xl mb-6 flex items-center justify-center text-4xl group-hover:scale-105 transition-transform">🍰</div>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-xs font-bold text-brand-green bg-white px-2.5 py-1 rounded-full border border-brand-green/10">Диабет-safe</span>
+                        <span class="text-xs text-brand-gray font-medium">180 ккал</span>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Фисташковый рулет с малиной</h3>
+                    <p class="text-sm text-brand-gray mb-6">Легкий меренговый рулет на эритрите с добавлением натуральной фисташковой пасты и свежей лесной малины.</p>
+                    <div class="flex items-center justify-between pt-4 border-t border-brand-green/10">
+                        <span class="text-xl font-extrabold text-brand-dark">420 ₽</span>
+                        <button onclick="alert('Блюдо добавлено в корзину')" class="bg-brand-dark hover:bg-brand-green text-white hover:text-white px-4 py-2 rounded-full text-xs font-bold transition-colors">В корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-green font-bold text-sm tracking-widest uppercase">Наше полное меню</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 tracking-tight">Попробуйте пользу на вкус</h2>
+                <p class="text-brand-gray mt-4">Каждое блюдо маркировано по КБЖУ. Подходит для профессиональной сушки, набора массы и строгого контроля сахара.</p>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-2 mb-12 max-w-2xl mx-auto bg-white p-2 rounded-2xl shadow-sm border border-gray-100">
+                <button onclick="filterCategory('soups')" id="tab-soups" class="tab-btn active px-6 py-3 rounded-xl font-bold text-sm transition-all bg-brand-green text-white">Супы</button>
+                <button onclick="filterCategory('pastas')" id="tab-pastas" class="tab-btn px-6 py-3 rounded-xl font-bold text-sm transition-all text-brand-gray hover:text-brand-dark">Пасты</button>
+                <button onclick="filterCategory('woks')" id="tab-woks" class="tab-btn px-6 py-3 rounded-xl font-bold text-sm transition-all text-brand-gray hover:text-brand-dark">Воки</button>
+                <button onclick="filterCategory('drinks')" id="tab-drinks" class="tab-btn px-6 py-3 rounded-xl font-bold text-sm transition-all text-brand-gray hover:text-brand-dark">Напитки & Коктейли</button>
+            </div>
+
+            <div id="menu-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="text-3xl mb-4">🥣</div>
+                        <h4 class="font-bold text-lg mb-1">Том Ям с морепродуктами</h4>
+                        <p class="text-xs text-brand-gray mb-4">Острый суп на кокосовом молоке с креветками и кальмарами.</p>
+                    </div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center">
+                        <span class="text-xs font-semibold text-brand-green">290 ккал</span>
+                        <span class="font-bold text-brand-dark">490 ₽</span>
+                    </div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Крем-суп из брокколи</h4><p class="text-xs text-brand-gray mb-4">Нежный суп-пюре с миндальными лепестками без сливок животного происхождения.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">180 ккал</span><span class="font-bold text-brand-dark">350 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Тыквенный суп на кокосовом</h4><p class="text-xs text-brand-gray mb-4">Пюре из запеченной тыквы с семечками и легкой ноткой имбиря.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">210 ккал</span><span class="font-bold text-brand-dark">360 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Грибной крем-суп</h4><p class="text-xs text-brand-gray mb-4">Ароматные шампиньоны и белые грибы с соевыми сливками.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">195 ккал</span><span class="font-bold text-brand-dark">380 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Куриный бульон с ширатаки</h4><p class="text-xs text-brand-gray mb-4">Легкий прозрачный бульон с фермерской курицей и низкоуглеводной лапшой.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">130 ккал</span><span class="font-bold text-brand-dark">310 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Рыбная уха из семги</h4><p class="text-xs text-brand-gray mb-4">Наваристый бульон из красной рыбы с зеленью и томатами черри.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">240 ккал</span><span class="font-bold text-brand-dark">450 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Гаспачо с базиликом</h4><p class="text-xs text-brand-gray mb-4">Холодный испанский суп из спелых томатов, огурцов и оливкового масла.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">110 ккал</span><span class="font-bold text-brand-dark">320 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Чечевичный суп с лимоном</h4><p class="text-xs text-brand-gray mb-4">Густой турецкий суп из красной чечевицы с восточными специями.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">260 ккал</span><span class="font-bold text-brand-dark">340 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Суп-пюре из шпината</h4><p class="text-xs text-brand-gray mb-4">Шпинатный крем-суп с добавлением молодого зеленого горошка.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">160 ккал</span><span class="font-bold text-brand-dark">350 ₽</span></div>
+                </div>
+                <div class="menu-item soup bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥣</div><h4 class="font-bold text-lg mb-1">Овощной минестроне</h4><p class="text-xs text-brand-gray mb-4">Итальянская классика с цукини, сельдереем и стручковой фасолью.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">140 ккал</span><span class="font-bold text-brand-dark">330 ₽</span></div>
+                </div>
+
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста Болоньезе GF</h4><p class="text-xs text-brand-gray mb-4">Кукурузные спагетти с фаршем из постной говядины и домашним томатным соусом.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">410 ккал</span><span class="font-bold text-brand-dark">480 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста Карбонара Лайт</h4><p class="text-xs text-brand-gray mb-4">Гречневая лапша, индейка су-вид, легкий соус на желтках без жирных сливок.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">450 ккал</span><span class="font-bold text-brand-dark">490 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста Песто с курицей</h4><p class="text-xs text-brand-gray mb-4">Рисовая паста с ароматным домашним песто и кусочками куриного филе на гриле.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">430 ккал</span><span class="font-bold text-brand-dark">460 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста с креветками и шпинатом</h4><p class="text-xs text-brand-gray mb-4">Амарантовая паста с королевскими креветками в нежном соусе.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">380 ккал</span><span class="font-bold text-brand-dark">540 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Фунчоза с овощами</h4><p class="text-xs text-brand-gray mb-4">Стеклянная лапша с болгарским перцем, цукини и кунжутным маслом.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">290 ккал</span><span class="font-bold text-brand-dark">390 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Грибная паста с трюфелем</h4><p class="text-xs text-brand-gray mb-4">Широкая рисовая лапша, вешенки, шампиньоны и капля трюфельного масла.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">360 ккал</span><span class="font-bold text-brand-dark">480 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста Аррабиата (острая)</h4><p class="text-xs text-brand-gray mb-4">Низкокалорийные спагетти с томатами, перчиком чили и чесноком.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">310 ккал</span><span class="font-bold text-brand-dark">410 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста с лососем и томатами</h4><p class="text-xs text-brand-gray mb-4">Кукурузная паста с кусочками норвежской семги под легким соусом.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">440 ккал</span><span class="font-bold text-brand-dark">560 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Овощная лазанья лазанья</h4><p class="text-xs text-brand-gray mb-4">Слои из баклажанов и цукини с томатным соусом и сыром тофу.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">240 ккал</span><span class="font-bold text-brand-dark">420 ₽</span></div>
+                </div>
+                <div class="menu-item pasta hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🍝</div><h4 class="font-bold text-lg mb-1">Паста Четыре сыра (Light)</h4><p class="text-xs text-brand-gray mb-4">Низкожирные сорта сыра, рисовая лапша, прованские травы.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">420 ккал</span><span class="font-bold text-brand-dark">470 ₽</span></div>
+                </div>
+
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Вок Терияки с курицей</h4><p class="text-xs text-brand-gray mb-4">Рисовая лапша, куриное филе, фасоль, соус терияки на основе эритрита.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">390 ккал</span><span class="font-bold text-brand-dark">440 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Говядина в устричном соусе</h4><p class="text-xs text-brand-gray mb-4">Гречневая лапша соба, нежная говядина, брокколи, стручковый перец.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">410 ккал</span><span class="font-bold text-brand-dark">480 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Морской Вок с креветками</h4><p class="text-xs text-brand-gray mb-4">Стеклянная лапша, тигровые креветки, ростки сои, имбирно-чесночный соус.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">340 ккал</span><span class="font-bold text-brand-dark">520 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Веган Вок с тофу</h4><p class="text-xs text-brand-gray mb-4">Лапша из цукини (zoodles), обжаренный тофу, арахисовая паста, кунжут.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">260 ккал</span><span class="font-bold text-brand-dark">380 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Острый Вок с индейкой</h4><p class="text-xs text-brand-gray mb-4">Рисовая лапша, фарш индейки, перец чили, зеленый лук.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">350 ккал</span><span class="font-bold text-brand-dark">420 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Свинина в кисло-сладком</h4><p class="text-xs text-brand-gray mb-4">Постная свиная вырезка, ананасы на стевии, болгарский перец.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">380 ккал</span><span class="font-bold text-brand-dark">440 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Вок Пад Тай с кальмаром</h4><p class="text-xs text-brand-gray mb-4">Традиционный тайский вкус с яйцом, арахисом и нежным кальмаром.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">330 ккал</span><span class="font-bold text-brand-dark">460 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Вок Ширатаки с овощами</h4><p class="text-xs text-brand-gray mb-4">Самый диетический вок. Лапша ширатаки (почти 0 ккал), грибы, зелень.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">95 ккал</span><span class="font-bold text-brand-dark">390 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Карри Вок с нутом</h4><p class="text-xs text-brand-gray mb-4">Веганский сытный вок с отварным нутом и соусом желтый карри.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">310 ккал</span><span class="font-bold text-brand-dark">380 ₽</span></div>
+                </div>
+                <div class="menu-item wok hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥡</div><h4 class="font-bold text-lg mb-1">Грибной удон без глютена</h4><p class="text-xs text-brand-gray mb-4">Толстая безглютеновая лапша с шиитаке и вешенками в соевом соусе.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">280 ккал</span><span class="font-bold text-brand-dark">410 ₽</span></div>
+                </div>
+
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Протеиновый шейк Черника</h4><p class="text-xs text-brand-gray mb-4">Изолят сывороточного белка, свежая черника, миндальное молоко.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">190 ккал</span><span class="font-bold text-brand-dark">290 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Детокс-смузи Сельдерей</h4><p class="text-xs text-brand-gray mb-4">Свежевыжатый сок сельдерея, зеленое яблоко, шпинат и огурец.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">85 ккал</span><span class="font-bold text-brand-dark">250 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Кето-капучино</h4><p class="text-xs text-brand-gray mb-4">Двойной эспрессо с кокосовым маслом MCT и взбитыми сливками без сахара.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">220 ккал</span><span class="font-bold text-brand-dark">260 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Матча Латте на кокосовом</h4><p class="text-xs text-brand-gray mb-4">Японский чай матча церемониального качества с растительным молоком.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">110 ккал</span><span class="font-bold text-brand-dark">280 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Лимонад Имбирь-Лайм</h4><p class="text-xs text-brand-gray mb-4">Освежающий напиток на основе газированной воды, имбиря и стевии.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">15 ккал</span><span class="font-bold text-brand-dark">190 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Амино-коктейль BCAA</h4><p class="text-xs text-brand-gray mb-4">Тренировочный напиток со вкусом зеленого яблока для восстановления мышц.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">45 ккал</span><span class="font-bold text-brand-dark">220 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Коллагеновый эликсир</h4><p class="text-xs text-brand-gray mb-4">Напиток с гидролизованным коллагеном и витамином С для суставов и кожи.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">70 ккал</span><span class="font-bold text-brand-dark">310 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Холодный каркаде с мятой</h4><p class="text-xs text-brand-gray mb-4">Травяной чай с добавлением свежей мяты и натурального сиропа цикория.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">12 ккал</span><span class="font-bold text-brand-dark">180 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Изотоник Цитрусовый</h4><p class="text-xs text-brand-gray mb-4">Восстанавливает солевой баланс после интенсивных кардио-нагрузок.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">60 ккал</span><span class="font-bold text-brand-dark">210 ₽</span></div>
+                </div>
+                <div class="menu-item drink hidden bg-white p-5 rounded-2xl border border-gray-100 hover:border-brand-green/20 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div><div class="text-3xl mb-4">🥤</div><h4 class="font-bold text-lg mb-1">Шоколадный веган-шейк</h4><p class="text-xs text-brand-gray mb-4">Соевое молоко, органический какао-порошок, кешью и подсластитель эритрит.</p></div>
+                    <div class="border-t border-gray-50 pt-3 flex justify-between items-center"><span class="text-xs font-semibold text-brand-green">240 ккал</span><span class="font-bold text-brand-dark">290 ₽</span></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="advantages" class="py-24 bg-white border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div class="lg:pr-8">
+                    <span class="text-brand-green font-bold text-sm tracking-widest uppercase">Качество и наука</span>
+                    <h2 class="text-3xl font-extrabold mt-2 tracking-tight">Бескомпромиссный подход к качеству</h2>
+                    <p class="text-brand-gray mt-4">Мы понимаем, что для спортсмена важна каждая калория, а для диабетика — безопасность уровня сахара в крови.</p>
+                </div>
+                <div class="space-y-8 lg:col-span-2">
+                    <div class="grid sm:grid-cols-2 gap-8">
+                        <div>
+                            <span class="text-2xl">🔬</span>
+                            <h3 class="font-bold text-lg mt-3 mb-1">Лабораторный контроль</h3>
+                            <p class="text-sm text-brand-gray">Каждое блюдо проходит проверку на гликемический индекс. Мы гарантируем отсутствие скрытых сахаров.</p>
+                        </div>
+                        <div>
+                            <span class="text-2xl">🌱</span>
+                            <h3 class="font-bold text-lg mt-3 mb-1">Clean Label (Чистый состав)</h3>
+                            <p class="text-sm text-brand-gray">Никаких искусственных красителей, консервантов и трансжиров. Только фермерские цельные продукты.</p>
+                        </div>
+                        <div>
+                            <span class="text-2xl">💪</span>
+                            <h3 class="font-bold text-lg mt-3 mb-1">Для спортивных результатов</h3>
+                            <p class="text-sm text-brand-gray">Правильные медленные углеводы, обилие аминокислот и чистый белок для ваших побед.</p>
+                        </div>
+                        <div>
+                            <span class="text-2xl">🛵</span>
+                            <h3 class="font-bold text-lg mt-3 mb-1">Термо-экспресс доставка</h3>
+                            <p class="text-sm text-brand-gray">Привозим еду в специальных термосумках. Еда сохраняет свежесть и все полезные свойства.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-green font-bold text-sm tracking-widest uppercase">Истории успеха</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 tracking-tight">Отзывы наших клиентов</h2>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <p class="text-brand-gray italic text-sm mb-6">«Как у спортсмена на сушке, у меня жесткие требования к БЖУ. С Sweet Fit я экономлю кучу времени на готовке. А воки и паста без глютена — это просто спасение, безумно вкусно!»</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-green/20 flex items-center justify-center font-bold text-brand-darkGreen">АМ</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Алексей Миронов</h4>
+                            <p class="text-xs text-brand-gray">Мастер спорта по бодибилдингу</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <p class="text-brand-gray italic text-sm mb-6">«У меня сахарный диабет 2 типа, и найти безопасную готовую еду — квест. Sweet Fit стал моим открытием. Сахар после их супов и десертов на эритрите остается в норме. Спасибо за вашу работу!»</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-green/20 flex items-center justify-center font-bold text-brand-darkGreen">ЕН</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Елена Новикова</h4>
+                            <p class="text-xs text-brand-gray">Клиент Sweet Fit более 1 года</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-sm flex flex-col justify-between">
+                    <p class="text-brand-gray italic text-sm mb-6">«Протеиновые коктейли и кето-десерты — это шедевр. Теперь правильное питание для меня не ассоциируется с пресной грудкой и гречкой. Рекомендую всем коллегам по залу!»</p>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-brand-green/20 flex items-center justify-center font-bold text-brand-darkGreen">ДК</div>
+                        <div>
+                            <h4 class="font-bold text-sm">Дмитрий Коваль</h4>
+                            <p class="text-xs text-brand-gray">Персональный тренер</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="py-24 bg-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-brand-dark text-white rounded-[2.5rem] p-8 sm:p-16 relative overflow-hidden shadow-2xl">
+                <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-brand-green/20 rounded-full blur-3xl"></div>
+                <div class="relative z-10 max-w-xl">
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mb-4">Начните питаться правильно уже завтра</h2>
+                    <p class="text-brand-light/80 mb-8 text-sm">Оставьте заявку. Наш диетолог свяжется с вами, поможет рассчитать суточную калорийность и подберет индивидуальное меню.</p>
+                    
+                    <form class="space-y-4" onsubmit="event.preventDefault(); alert('Спасибо! Ваша заявка принята. Менеджер свяжется с вами в течение 10 минут.');">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <input type="text" placeholder="Ваше имя" required class="bg-white/10 border border-white/20 text-white rounded-2xl px-5 py-4 focus:outline-none focus:border-brand-green transition-colors text-sm w-full placeholder:text-white/50">
+                            <input type="tel" placeholder="Номер телефона" required class="bg-white/10 border border-white/20 text-white rounded-2xl px-5 py-4 focus:outline-none focus:border-brand-green transition-colors text-sm w-full placeholder:text-white/50">
+                        </div>
+                        <div class="flex items-center space-x-2 py-2">
+                            <input type="checkbox" id="agree" required class="rounded accent-brand-green bg-white/10 border-white/20">
+                            <label for="agree" class="text-xs text-white/70">Согласен на обработку персональных данных</label>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-green hover:bg-brand-darkGreen text-white font-extrabold py-4 rounded-2xl transition-all shadow-lg shadow-brand-green/30">
+                            Получить консультацию диетолога
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-white border-t border-white/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div>
+                <span class="text-xl font-extrabold tracking-tight">SWEET<span class="text-brand-green">FIT</span></span>
+                <p class="text-xs text-white/50 mt-1">© 2026 Sweet Fit. Все права защищены.</p>
+            </div>
+            <div class="flex space-x-6 text-sm text-white/75">
+                <a href="#about" class="hover:text-brand-green transition-colors">О нас</a>
+                <a href="#menu" class="hover:text-brand-green transition-colors">Меню</a>
+                <a href="#advantages" class="hover:text-brand-green transition-colors">Польза</a>
+            </div>
+            <div class="text-right">
+                <p class="text-xs text-white/50">Горячая линия поддержки:</p>
+                <a href="tel:+79991234567" class="font-bold text-brand-green text-sm hover:underline">+7 (999) 123-45-67</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function filterCategory(category) {
+            // Сброс активного класса у вкладок
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-green', 'text-white');
+                btn.classList.add('text-brand-gray', 'hover:text-brand-dark');
+            });
+
+            // Установка активного класса на нажатую вкладку
+            const activeTab = document.getElementById('tab-' + category);
+            activeTab.classList.add('bg-brand-green', 'text-white');
+            activeTab.classList.remove('text-brand-gray', 'hover:text-brand-dark');
+
+            // Скрытие всех блюд
+            document.querySelectorAll('.menu-item').forEach(item => {
+                item.classList.add('hidden');
+            });
+
+            // Отображение блюд выбранной категории
+            if (category === 'soups') {
+                document.querySelectorAll('.soup').forEach(item => item.classList.remove('hidden'));
+            } else if (category === 'pastas') {
+                document.querySelectorAll('.pasta').forEach(item => item.classList.remove('hidden'));
+            } else if (category === 'woks') {
+                document.querySelectorAll('.wok').forEach(item => item.classList.remove('hidden'));
+            } else if (category === 'drinks') {
+                document.querySelectorAll('.drink').forEach(item => item.classList.remove('hidden'));
+            }
+        }
+    </script>
+</body>
+</html>
